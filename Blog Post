@@ -1,0 +1,62 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog Post</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+h1{
+    color:#0077b6;
+}
+
+.date{
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ประโยชน์ของการเรียนรู้ HTML</h1>
+
+<p class="date">12 มิถุนายน 2026</p>
+
+<p>
+HTML เป็นภาษาพื้นฐานที่ใช้ในการสร้างเว็บไซต์
+ช่วยให้เราสามารถออกแบบและจัดโครงสร้างเนื้อหาบนเว็บได้
+</p>
+
+<p>
+การเรียน HTML เป็นก้าวแรกสำหรับผู้ที่ต้องการเป็นนักพัฒนาเว็บไซต์
+เพราะสามารถนำไปต่อยอดกับ CSS และ JavaScript ได้
+</p>
+
+<p>
+ปัจจุบันเว็บไซต์มีบทบาทสำคัญในทุกองค์กร
+ดังนั้นการมีพื้นฐาน HTML จึงเป็นทักษะที่มีประโยชน์อย่างมาก
+</p>
+
+</div>
+
+</body>
+</html>
+```
